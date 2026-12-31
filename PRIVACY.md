@@ -9,7 +9,7 @@ saved last), and, after you sign in, the email address of your Google account (o
 Google only for access to that folder. It cannot see your other Drive files, your mail or anything else. The developer has
 no server and receives none of your data.
 
-**Updates.** Only when you press "Check for updates", WowSync asks GitHub for the newest version and downloads it from there.
+**Updates.** Only when you press "Check for WowSync updates", WowSync asks GitHub for the newest version and downloads it from there.
 Nothing about you or your files is sent.
 
 **What stays on your PC.** Your Google sign-in key (encrypted by Windows for your user), your settings, a log file and the

@@ -9,6 +9,9 @@ saved last), and, after you sign in, the email address of your Google account (o
 Google only for access to that folder. It cannot see your other Drive files, your mail or anything else. The developer has
 no server and receives none of your data.
 
+**Updates.** Only when you press "Check for updates", WowSync asks GitHub for the newest version and downloads it from there.
+Nothing about you or your files is sent.
+
 **What stays on your PC.** Your Google sign-in key (encrypted by Windows for your user), your settings, a log file and the
 backups, all in `%LOCALAPPDATA%\WowSync`.
 
@@ -16,7 +19,7 @@ backups, all in `%LOCALAPPDATA%\WowSync`.
 Google APIs follows the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy),
 including the Limited Use requirements.
 
-**Deleting it.** In Google Drive on the web: Settings > Manage apps > WowSync > Options > Delete hidden app data. You can
+**Deleting it.** Press "Delete cloud data" in WowSync (version 0.3.0 and newer), or in Google Drive on the web: Settings > Manage apps > WowSync > Options > Delete hidden app data. You can
 remove WowSync's access at https://myaccount.google.com/connections. On your PC, delete the folder named above.
 
 **Questions:** useleess.mods@gmail.com

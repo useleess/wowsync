@@ -16,6 +16,8 @@ The two smaller buttons go one way only, for when you want to decide the directi
 - **Push**: the saved setup becomes exactly what is on this PC, even if this PC is older.
 - **Pull**: this PC becomes exactly the saved setup. Nothing is sent.
 
+**Compare** changes nothing. It lists what is different between this PC and the saved setup, and which side is newer.
+
 **Check for WowSync updates** gets the newest version of WowSync itself (not of your addons) from this page. It only looks when you press it, and asks before installing.
 
 **Delete cloud data** (it asks first) removes everything WowSync saved in your Google Drive. The WoW files on your PCs stay.
